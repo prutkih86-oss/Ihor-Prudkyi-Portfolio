@@ -114,7 +114,7 @@ window.PROJECTS = [
   },
   {
     "id": "beauty-ai-powerbi",
-    "title": "Beauty AI — Power BI Analytics",
+    "title": "Beauty AI – Power BI Analytics",
     "short": "Beauty AI",
     "kicker": "Business intelligence",
     "category": "BI & dashboards",

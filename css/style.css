@@ -340,3 +340,18 @@ footer{padding:30px 0 50px;color:var(--muted);font-size:13px;display:flex;justif
 /* On the narrow desktop transition, allow buttons and chips to wrap before they collide. */
 @media(min-width:1001px) and (max-width:1120px){.hero #cta{flex-wrap:wrap}.chip-row{flex-wrap:wrap}.chip-row .chip{flex:1 0 auto}}
 @media(min-width:701px){[data-theme="b"] .card-body>p{min-height:6.4em}}
+
+/* Production layout fix — project grid only. */
+#projects{scroll-margin-top:104px}
+#grid .card-media{flex:none;aspect-ratio:16/9}
+#grid .card-body{min-width:0}
+#grid .card-body>p,#grid .card-body h3,#grid .stack,#grid .metric,#grid .btns{min-height:0}
+#grid .btns{align-content:start;align-items:start}
+#grid .btns .btn{white-space:nowrap}
+@supports (grid-template-rows:subgrid){
+  #grid{row-gap:20px}
+  #grid .card:not(.hide){display:grid;grid-template-rows:subgrid;grid-row:span 7;row-gap:0}
+  #grid .card-media{grid-row:1}
+  #grid .card-body{display:grid;grid-template-rows:subgrid;grid-row:2 / span 6;row-gap:12px}
+  #grid .btns{margin-top:0}
+}

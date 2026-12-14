@@ -92,7 +92,7 @@
     /* ---------- SHOWCASE: real projects, auto-rotate, pause on hover ---------- */
     const feat = D.filter(p => p.featured);
     const show = $('#show');
-    $('#featured-label').textContent = `Featured projects · ${feat.length} of ${D.length}`;
+    $('#featured-label').textContent = 'Featured projects';
     if (show && feat.length) {
       const DUR = 6500;
       let cur = 0, elapsed = 0, paused = false, swapTimer, last = performance.now();
