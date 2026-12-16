@@ -10,7 +10,7 @@ $("#hero").innerHTML=`<div><h1>${esc(P.name)}</h1><div class="role">${esc(P.role
 <a class="btn" href="${P.github}" ${ext}>GitHub</a><a class="btn" href="${P.linkedin}" ${ext}>LinkedIn</a><a class="btn" href="#contact">Contact</a></div>
 </div>
 <div class="side"><div class="portrait"><img src="${esc(P.portrait)}" alt="Ihor Prudkyi"></div><div class="status"><i></i>${esc(P.status)}</div></div>`;
-$("#tech").innerHTML=window.TECH.map(([n,f])=>`<div class="tile"><span class="ic"><img src="assets/logos/${f.includes(".")?f:f+".svg"}" alt=""></span>${esc(n)}</div>`).join("");
+$("#tech").innerHTML=window.TECH.map(([n,f])=>`<div class="tile"><span class="ic"><img src="assets/logos/${f.includes(".")?f:f+".svg"}" alt=""></span><span class="cap">${esc(n)}</span></div>`).join("");
 $("#skills").innerHTML=window.SKILLS.map(([a,b])=>`<p><b>${a}</b>${esc(b)}</p>`).join("");
 $("#grid").innerHTML=window.PROJECTS.map((p,i)=>`<article class="card" data-f="${p.filters.join(" ")}"><a class="shot" ${p.bg?`style="background:${p.bg}"`:""} href="${esc(p.url)}" ${ext} tabindex="-1" aria-hidden="true"><img ${p.fit?`class="${p.fit}"`:""} src="${esc(p.img)}" ${p.local?`data-l="${esc(p.local)}" onerror="if(this.dataset.l){this.src=this.dataset.l;this.dataset.l=''}"`:""} alt="${esc(p.title)} preview"></a>
 <div class="body"><div class="cat">${p.logos.map(k=>lg(k,NAMES[k])).join("")}<span>${esc(p.cat)}</span></div><h3>${esc(p.title)}</h3><p>${esc(p.desc)}</p>
