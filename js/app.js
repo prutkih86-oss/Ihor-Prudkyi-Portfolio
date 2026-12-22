@@ -17,7 +17,7 @@ $("#grid").innerHTML=window.PROJECTS.map((p,i)=>`<article class="card" data-f="$
 <div class="links">${p.links.map(([t,u],j)=>`<a class="go ${j?"sec":""}" href="${esc(u)}" ${ext}>${esc(t)} ↗</a>`).join("")}</div></div></article>`).join("");
 const cards=[...document.querySelectorAll(".card")];
 const present=window.FILTERS.filter(([k])=>cards.some(c=>c.dataset.f.split(" ").includes(k)));
-$("#filters").innerHTML=`<button class="chip on" data-k="all" aria-pressed="true">All</button>`+present.map(([k,n])=>`<button class="chip" data-k="${k}" aria-pressed="false">${lg(k,"")}${n}</button>`).join("");
+$("#filters").innerHTML=`<button class="chip on" data-k="all" aria-pressed="true" aria-label="All projects">All</button>`+present.map(([k,n])=>`<button class="chip" data-k="${k}" aria-pressed="false" aria-label="${n}" title="${n}">${lg(k,"")}<span class="nm">${n}</span></button>`).join("");
 $("#filters").addEventListener("click",e=>{const b=e.target.closest(".chip");if(!b)return;
  document.querySelectorAll(".chip").forEach(c=>{const on=c===b;c.classList.toggle("on",on);c.setAttribute("aria-pressed",on)});
  const k=b.dataset.k;cards.forEach(c=>c.hidden=!(k==="all"||c.dataset.f.split(" ").includes(k)));});
