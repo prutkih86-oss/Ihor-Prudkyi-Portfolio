@@ -9,7 +9,7 @@ window.PROFILE={
   email:"mailto:ihor.prudkyi.da@gmail.com"
 };
 const RAW="https://raw.githubusercontent.com/prutkih86-oss/";
-window.TECH=[["SQL","sql"],["PostgreSQL","postgresql"],["BigQuery","bigquery"],["Python","python"],["Pandas","pandas"],["NumPy","numpy"],["Power BI","powerbi"],["Tableau","tableau"],["Looker Studio","looker-studio.png"],["Excel","excel"],["Sheets","sheets"],["Databricks","databricks"],["PySpark","spark"],["Delta Lake","delta-lake.svg"],["GA4","ga4"],["GTM","gtm"],["Colab","colab"],["React","react"],["TypeScript","typescript"],["Git","git"]];
+window.TECH=[["SQL Server","sqlserver.png"],["PostgreSQL","postgresql"],["BigQuery","bigquery"],["Python","python"],["Pandas","pandas"],["NumPy","numpy"],["Power BI","powerbi"],["Tableau","tableau"],["Looker Studio","looker-studio.png"],["Excel","excel"],["Sheets","sheets"],["Databricks","databricks"],["PySpark","spark"],["Delta Lake","delta-lake.svg"],["GA4","ga4"],["GTM","gtm"],["Colab","colab"],["React","react"],["TypeScript","typescript"],["Git","git"]];
 window.SKILLS=[["Analytics","Statistics · A/B Testing · Cohort Analysis · ETL pipelines · Data quality validation · Dashboards"],["Data","SQL · Medallion architecture · Delta Lake · REST API"],["Reporting","Power BI · Tableau · Looker Studio · Excel · Google Sheets · GA4 · Google Tag Manager"]];
 window.FILTERS=[["powerbi","Power BI"],["tableau","Tableau"],["databricks","Databricks"],["python","Python"],["ga4","GA4"],["sheets","Google Sheets"],["react","React"]];
 /* To swap a link/preview later (e.g. new GitHub repo) edit only url / img / local / links here. */
